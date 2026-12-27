@@ -1,2 +1,4 @@
 out/
 keystore/
+__pycache__/
+*.pyc
